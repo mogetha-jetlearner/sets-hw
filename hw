@@ -1,0 +1,15 @@
+def is_pangram(text):
+    alphabet = set("abcdefghijklmnopqrstuvwxyz")
+    
+    letters = set(text.lower())
+    
+    return alphabet <= letters  
+
+
+# user input
+sentence = input("Enter a sentence: ")
+
+if is_pangram(sentence):
+    print("Pangram")
+else:
+    print("Not a pangram")
